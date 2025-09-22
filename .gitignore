@@ -1,0 +1,5 @@
+.DS_Store
+*.kicad_sch-bak
+fp-info-cache
+*.lck
+*backups/*.zip
